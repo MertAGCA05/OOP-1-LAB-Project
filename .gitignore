@@ -11,6 +11,13 @@
 *.gch
 *.pch
 
+# Visual Studio References
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+*.user
+
 # Linker files
 *.ilk
 
