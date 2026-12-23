@@ -66,3 +66,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+/OOP-1 LA.78bb8ba6/x64/Debug
+/.vs
+/RCa19704
