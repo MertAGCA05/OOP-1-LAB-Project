@@ -10,6 +10,3 @@ A C++ application that manages student enrollment inside a university department
 
 Open the solution file in Visual Studio and press Ctrl+F5.
 This project uses ISO C++17 (Project -> Properties -> C/C++ Language -> C++ Language Standard).
-
-## Workflow
-'main' is protected. Everyone works on their own branch ('feature/...') and merges through a pull request. 
