@@ -4,7 +4,7 @@ A C++ application that manages student enrollment inside a university department
 ## Team and Responsibilities
 | Team Member | Classes | Other |
 |---|---|---|
-| Mert Ağca | Assesment, Exam, Homework, Project, GradingPolicy, LetterGrading, PassFailGrading | main.cpp, Report and Presentation sections for these classes. |
+| Mert Ağca | Assessment, Exam, Homework, Project, GradingPolicy, LetterGrading, PassFailGrading | main.cpp, Report and Presentation sections for these classes. |
 
 ## Build
 
